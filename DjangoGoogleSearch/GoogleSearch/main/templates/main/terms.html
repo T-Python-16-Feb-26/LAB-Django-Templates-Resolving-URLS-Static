@@ -1,0 +1,129 @@
+{%extends 'main/base.html' %}
+{% load static %}
+
+{% block title%} Google Terms of Service {% endblock %}
+
+{% block content %}
+
+<!-- ======== Terms Container Start ======== -->
+<div class="terms-container">
+
+    <!-- ===== Header Section Start ===== -->
+    <header class="header-image">
+        <img src="{% static 'images/terms.png' %}" alt="terms image">
+    </header>
+    <!-- ===== Header Section End ===== -->
+
+    <!-- ===== Terms body Section Start ===== -->
+    <div class="terms-body">
+
+        <!-- ===== Subtitle + Country info  Section Start ===== -->
+        <p class="subtitle">Effective 5 January 2022 | Archived versions |
+            <a href="{% static 'pdf/google_terms_of_service_en.pdf' %}" download>
+                Download PDF
+            </a>
+        </p>
+        <div class="country-info">
+            <p>Country version: <span>Saudi Arabia</span></p>
+        </div>
+        <!-- ===== Subtitle + Country info  Section End ===== -->
+
+        <hr>
+
+        <!-- ===== Terms Overview Section Start ===== -->
+        <section>
+
+            <!-- Intro -->
+            <h2>What’s covered in these terms</h2>
+            <p class="intro-text">
+                <strong>We know it’s tempting to skip these Terms of Service, but it’s
+                    important to establish what you can expect from us as you use Google
+                    <span class="highlight">services</span>, and what we expect from you.
+                </strong>
+            </p>
+
+            <!-- Terms List -->
+            <p>
+                These Terms of Service reflect <span class="highlight">the way that Google’s business works </span>,
+                the laws that apply to our company, and <span class="highlight">certain things that we’ve always believed to be true</span>.
+                As a result, these Terms of Service help define Google’s relationship with you as you interact with our services.
+                For example, these terms include the following topic headings:
+            </p>
+            <ul class="terms-list">
+                <li>
+                    <strong>
+                        <span class="highlight">What you can expect from us</span>
+                    </strong>:which describes how we provide and develop our services.
+                </li>
+                <li>
+                    <strong>
+                        <span class="highlight">What we expect from you</span>
+                    </strong>: which establishes certain rules for using our services.
+                </li>
+                <li>
+                    <strong>
+                        <span class="highlight">Content in Google services</span>
+                    </strong>:which describes the intellectual property rights to the content that you find in our services – whether that content belongs to you, Google or others.
+                </li>
+                <li>
+                    <strong>
+                        <span class="highlight">In case of problems or disagreements</span>
+                    </strong>:which describes other legal rights that you have, and what to expect in case someone violates these terms.
+                </li>
+            </ul>
+            <p>
+                Understanding these terms is important because, by using our services, you’re agreeing to these terms.
+            </p>
+            <p>
+                Besides these terms, we also publish a <span class="highlight">Privacy Policy</span>.
+                Although it’s not part of these terms, we encourage you to read it to better understand how you can
+                <span class="highlight">update, manage, export and delete your information.</span>
+            </p>
+
+            <hr>
+
+            <!-- Terms Section  -->
+            <section class="terms-section">
+                <h2>Terms</h2>
+
+                <!-- Service Provider -->
+                <h3>Service provider</h3>
+                <p>Google <span class="highlight">services</span> are provided by, and you’re contracting with: <br>
+                    Google LLC organised under the laws of the State of Delaware, USA, and operating under the laws of the USA
+                    1600 Amphitheatre Parkway Mountain View, California 94043 USA
+                </p>
+
+            </section>
+
+            <!--  Age Requirements Section -->
+            <section class="age-requirements">
+                <h3>Age requirements</h3>
+                <p>
+                    If you’re under the <span class="highlight">age required to manage your own Google Account</span>,
+                    you must have your parent or legal guardian’s permission use a Google Account.
+                    Please ask your parent or legal guardian to read these terms with you.
+                </p>
+                <br>
+                <p>
+                    If you’re a parent or legal guardian, and you allow your child to use the a <span class="highlight">services</span>,
+                    then these terms apply to you and you’re responsible for your child’s activity on the services.
+                </p>
+                <br>
+                <p>
+                    Some Google services have additional age requirements as described in their
+                    <span class="highlight">service-specific additional terms and policies</span>
+                    service-specific additional terms and policies
+                </p>
+            </section>
+
+
+        </section>
+        <!-- ===== Terms Overview Section End ===== -->
+
+    </div>
+    <!-- ===== Terms Body Section End ===== -->
+
+</div>
+<!-- ======== Terms Container End ======== -->
+
+{% endblock %}

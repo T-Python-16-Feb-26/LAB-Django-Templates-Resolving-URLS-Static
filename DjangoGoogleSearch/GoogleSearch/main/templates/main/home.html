@@ -1,0 +1,86 @@
+{%extends 'main/base.html' %}
+{% load static %}
+
+{% block title%} Google {% endblock %}
+
+{% block content %}
+
+<!-- ======== Main Container Start ======== -->
+<div class="search-container">
+
+    <!-- ===== Google Logo Section Start ===== -->
+    <div class="logo-wrapper">
+        <a href="/">
+            <img
+                src="{% static 'images/google-logo.png' %}"
+                alt="Google Logo">
+        </a>
+    </div>
+    <!-- ===== Google Logo Section End ===== -->
+
+    <!-- ===== Search Form Start ===== -->
+    <form action="https://www.google.com/search"
+        method="GET"
+        id="search-form"
+        target="_blank">
+
+        <!-- Search Input Field -->
+        <input
+            type="text"
+            name="q"
+            id="search-input"
+            placeholder="Search Google or Type URL"
+            required>
+
+        <!-- Search Icon (Left) -->
+        <img
+            src="{% static 'images/search-icon.png' %}"
+            alt="search icon"
+            id="search-icon">
+
+        <!-- Extra Icons Mic + Camera (Right Side) -->
+        <div class="search-icons">
+            <img
+                src="{% static 'images/mircophone.png' %}"
+                alt="mic icon"
+                id="mic-icon">
+            <img
+                src="{% static 'images/camera.png' %}"
+                alt="camera icon"
+                id="camera-icon">
+        </div>
+
+        <!-- ===== Buttons Section Start ===== -->
+        <div class="search-buttons">
+
+            <!-- Google Search Button -->
+            <input
+                type="submit"
+                value="Google Search"
+                id="search-btn">
+
+            <!-- I'm Feeling Good Button (External Link) -->
+            <a href="https://asoftmurmur.com/"
+                class="feel-btn"
+                target="_blank">
+                I'm Feeling Good
+            </a>
+
+        </div>
+        <!-- ===== Buttons Section End ===== -->
+
+    </form>
+    <!-- ===== Search Form End ===== -->
+
+    <!-- ===== Language Section Start ===== -->
+    <div class="lang">
+        <p>Google Offered in :
+            <a href="">العربية</a>
+        </p>
+    </div>
+    <!-- ===== Language Section End ===== -->
+
+</div>
+<!-- ======== Main Container End ========= -->
+
+{% endblock %}
