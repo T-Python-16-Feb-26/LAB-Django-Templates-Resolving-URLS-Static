@@ -333,3 +333,102 @@ body
 }
 
 
+
+/* Dark mode effect for the entire page */
+
+body.dark-mode, 
+body.dark-mode .terms-page,
+body.dark-mode .home-content {
+    background-color: #171717 !important;
+    color: #e8eaed !important;
+}
+
+body.dark-mode p,
+body.dark-mode a,
+body.dark-mode .custom-list li {
+    color: #e8eaed !important;
+}
+
+body.dark-mode strong,
+body.dark-mode h1, 
+body.dark-mode h3{
+    color: #ffffff !important;
+}
+
+.dark-mode .search-form,
+.dark-mode .search-input-wrapper {
+    background-color: #303134 !important;
+    border-color: #5f6368 !important;
+}
+
+.dark-mode .search-form input {
+    color: #ffffff !important;
+}
+
+.dark-mode .buttons input {
+    background-color: #303134 !important;
+    color: #e8eaed !important;
+    border: none !important;
+    transition: all 0.2s ease-in-out;
+}
+
+.dark-mode .buttons input:hover {
+    background-color: #3c4043 !important;
+    border: 1px solid #5f6368 !important;
+}
+
+.dark-mode .settings-menu {
+    background-color: #171717 !important;
+    border: 1px solid #3c4043 !important;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.5) !important;
+}
+
+.dark-mode .settings-menu a {
+    color: #e8eaed !important;
+    background-color: transparent !important;
+}
+
+.dark-mode .settings-menu a:hover {
+    background-color: #2a2a2a !important;
+}
+
+.dark-mode #footer {
+    background-color: #171717 !important;
+}
+
+.dark-mode #footer .country {
+    color: #e8eaed !important;
+    border-bottom: 1px solid #3c4043 !important;
+}
+
+body.dark-mode .terms-page a {
+    color: #8ab4f8 !important;
+    text-decoration: none;
+}
+
+body.dark-mode .terms-page a:hover {
+    text-decoration: underline;
+}
+
+body.dark-mode .address-box {
+    background-color: #202124 !important;
+    border: 1px solid #3c4043 !important;
+    color: #bdc1c6 !important;
+}
+
+body.dark-mode section {
+    border-bottom: 1px solid #3c4043 !important;
+}
+
+body.dark-mode .terms-hero-image img {
+    filter: invert(91%) hue-rotate(180deg) brightness(110%);
+}
+
+.dark-mode .language-section a {
+    color: #0266C8 !important;
+    text-decoration: none;
+}
+
+.dark-mode .language-section a:hover {
+    text-decoration: underline;
+}
