@@ -1,12 +1,24 @@
-*{
+
+html, body {
+    height: 100%;
     margin: 0;
-    padding: 0;
-    font-family: 'Arial', sans-serif;/*تعديللل*/
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    font-family: 'Arial', sans-serif;
+}
+
+main {
+    flex: 1;
 }
 
 .all-content{
     display: flex;
     flex-direction: column;
+    flex: 1;
+
     
 }
 
@@ -65,6 +77,57 @@
    
 }
 /*end of nav-bar design*/
+
+
+/*footer section*/
+
+.main-footer{
+    background-color: #f2f2f2;
+    width: 100%;
+    padding: 0.4rem 0; 
+    align-items: center;
+
+}
+
+.main-footer h6{
+    padding:  0.2rem 1.4rem;
+    margin: 0;
+    font-size: 12px;
+    font-weight: 100;
+}
+
+.main-footer hr{
+    height: 1px;
+  background-color: rgb(220, 220, 220);
+  border: none;
+}
+
+.line-footer{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    padding:0 1.7rem;
+    margin-top: 0.6rem;
+}
+
+.links-line{
+    display: flex;
+    flex-direction: row;
+    gap: 1.3rem;
+}
+
+.links a{
+    text-decoration: none;
+    font-size: 12px;
+    color: black;
+}
+
+.links a:hover{
+    text-decoration: underline 1px;
+    color: black;
+}
+
+
 
 /*main section design*/
 
@@ -157,59 +220,47 @@
 /*end of main section design*/
 
 
+/*main terms section design*/
 
-
-
-
-/*footer section*/
-
-.main-footer{
-    background-color: #f2f2f2;
-    position: absolute;
-    bottom: 0;
-    width: 100%;
-    padding: 0.4rem 0; 
-    align-items: center;
-
+.main-terms{
+   display: flex;
+   flex-direction: column;
+   padding: 0 16rem;
+   margin-bottom: 4rem;
 }
 
-.main-footer h6{
-    padding:  0.5rem 1.4rem;
-    margin-bottom: 0.2rem;
-    font-size: 12px;
-    font-weight: 100;
+.img-terms{
+    width: 110vh;
 }
 
-.main-footer hr{
-    height: 1px;
-  background-color: rgb(220, 220, 220);
-  border: none;
-}
-
-.line-footer{
+.text-content{
     display: flex;
-    flex-direction: row;
-    justify-content: space-between;
-    padding:0 1.7rem;
-    margin-top: 0.6rem;
+    flex-direction: column;
 }
 
-.links-line{
-    display: flex;
-    flex-direction: row;
-    gap: 1.3rem;
+.text-content p{
+    font-size: 14px;
+    margin: 0.2rem 0;
 }
 
-.links a{
+.link-term {
+    color: #1f12ad;
     text-decoration: none;
-    font-size: 12px;
-    color: black;
 }
 
-.links a:hover{
-    text-decoration: underline 1px;
-    color: black;
+.text-content h3{
+    margin: 0.5rem 0;
 }
 
+.text-content h4{
+    margin: 0.6rem 0;
+}
 
+.text-content h5{
+    margin: 0.5rem 0;
+}
 
+.text-content ul{
+    padding-left: 0.5rem;
+    margin-left: 0.5rem;
+}
