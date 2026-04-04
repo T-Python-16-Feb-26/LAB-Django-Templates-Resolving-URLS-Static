@@ -1,0 +1,92 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{% block title %} {% endblock %}</title>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" />
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+</head>
+<body>
+    <header> 
+        <nav id="navbar">
+         <div class="nav-links">
+             <a href="#">Gmail</a>
+             <a href="https://www.google.com/imghp?hl=en&authuser=0&ogbl">Images</a>
+          </div>
+        
+         <div class="nav-actions">
+            <div class="squareicone">
+                <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#5f6368"><path d="M183.5-183.5Q160-207 160-240t23.5-56.5Q207-320 240-320t56.5 23.5Q320-273 320-240t-23.5 56.5Q273-160 240-160t-56.5-23.5Zm240 0Q400-207 400-240t23.5-56.5Q447-320 480-320t56.5 23.5Q560-273 560-240t-23.5 56.5Q513-160 480-160t-56.5-23.5Zm240 0Q640-207 640-240t23.5-56.5Q687-320 720-320t56.5 23.5Q800-273 800-240t-23.5 56.5Q753-160 720-160t-56.5-23.5Zm-480-240Q160-447 160-480t23.5-56.5Q207-560 240-560t56.5 23.5Q320-513 320-480t-23.5 56.5Q273-400 240-400t-56.5-23.5Zm240 0Q400-447 400-480t23.5-56.5Q447-560 480-560t56.5 23.5Q560-513 560-480t-23.5 56.5Q513-400 480-400t-56.5-23.5Zm240 0Q640-447 640-480t23.5-56.5Q687-560 720-560t56.5 23.5Q800-513 800-480t-23.5 56.5Q753-400 720-400t-56.5-23.5Zm-480-240Q160-687 160-720t23.5-56.5Q207-800 240-800t56.5 23.5Q320-753 320-720t-23.5 56.5Q273-640 240-640t-56.5-23.5Zm240 0Q400-687 400-720t23.5-56.5Q447-800 480-800t56.5 23.5Q560-753 560-720t-23.5 56.5Q513-640 480-640t-56.5-23.5Zm240 0Q640-687 640-720t23.5-56.5Q687-800 720-800t56.5 23.5Q800-753 800-720t-23.5 56.5Q753-640 720-640t-56.5-23.5Z"/></svg>
+            </div>
+            <input type="button" value="Sign in" class="Signin-button">
+         </div>
+       </nav>
+    </header>
+
+    <main>
+
+         {% block content %}
+         {% endblock %}
+
+    </main>
+    
+ <footer id="footer">
+    <div class="country">
+        <p>Saudi Arabia</p>
+    </div>
+
+    <div class="links-row">
+        <div class="left-links">
+            <a href="https://about.google/?utm_source=google-SA&utm_medium=referral&utm_campaign=hp-footer&fg=1">About</a>
+            <a href="https://business.google.com/en-all/google-ads/?subid=ww-ww-et-g-awa-a-g_hpafoot1_1!o2&utm_source=google.com&utm_medium=referral&utm_campaign=google_hpafooter&fg=1">Advertising</a>
+            <a href="https://business.google.com/en-all/business-profile/?subid=ww-ww-et-g-awa-a-g_hpbfoot1_1!o2&utm_source=google.com&utm_medium=referral&utm_campaign=google_hpbfooter&fg=1">Business</a>
+            <a href="https://www.google.com/search/howsearchworks/?fg=1">How Search works</a>
+        </div>
+    <div class="right-links">
+            <a href="https://policies.google.com/privacy?hl=en-SA&fg=1">Privacy</a>
+            <a href="{% url 'main:terms_view'%}">Terms</a>
+        <div class="settings-item">
+              <a href="#" class="settings-trigger">Settings</a>
+    
+            <div class="settings-menu">
+                <a href="https://www.google.com/preferences?hl=en-SA&fg=1">Search settings</a>
+               <a href="https://www.google.com/advanced_search?hl=en-SA&fg=1">Advanced search</a>
+               <a href="https://myaccount.google.com/yourdata/search?utm_source=googlemenu&fg=1&pli=1">Your data in Search</a>
+               <a href="https://myactivity.google.com/product/search?utm_source=google&hl=en-SA&fg=1">Search history</a>
+               <a href="https://support.google.com/?hl=en-SA#topic=3378866">Search help</a>
+               <a href="https://www.google.com/?pccc=1">Send feedback</a>
+
+               <a href="javascript:void(0)" id="dark-mode-toggle">Dark theme: <span id="theme-status">Off</span></a>
+           </div>
+        </div>
+     </div>
+    </div>
+  </footer>
+
+  <script>
+    const darkToggle = document.getElementById('dark-mode-toggle');
+
+    window.addEventListener('DOMContentLoaded', () => {
+        if (localStorage.getItem('theme') === 'dark') {
+            document.body.classList.add('dark-mode');
+            const status = document.getElementById('theme-status');
+            if (status) status.textContent = 'On';
+        }
+    });
+
+    if (darkToggle) {
+        darkToggle.addEventListener('click', (e) => {
+            e.preventDefault();
+            document.body.classList.toggle('dark-mode');
+            const isDark = document.body.classList.contains('dark-mode');
+            localStorage.setItem('theme', isDark ? 'dark' : 'light');
+            const status = document.getElementById('theme-status');
+            if (status) status.textContent = isDark ? 'On' : 'Off';
+        });
+    }
+  </script> 
+  
+</body>
+</html>
