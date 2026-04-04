@@ -158,12 +158,20 @@ body
     display: flex;
     flex-direction: column;
     align-items: center;
-    margin-top: 15vh; 
+    margin-top: 15vh;
+    width: 100%;
 }
 
 .logo img {
     width: 272px;
     margin-bottom: 25px;
+}
+
+.search-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
 }
 
 .search-form {
@@ -184,14 +192,19 @@ body
     border-color: rgba(223,225,229,0);
 }
 
-
 .search-form input {
-    flex: 1; 
+    flex: 1;
     border: none;
     outline: none;
     padding: 0 10px;
     font-size: 16px;
     height: 34px;
+    background: transparent;
+}
+
+.search-icon svg {
+    display: block;
+    margin-top: 2px;
 }
 
 .tool-icon {
@@ -201,9 +214,10 @@ body
     cursor: pointer;
 }
 
-
 .buttons {
     padding-top: 18px;
+    display: flex;
+    justify-content: center;
 }
 
 .buttons input {
@@ -211,13 +225,12 @@ body
     border: 1px solid #f8f9fa;
     border-radius: 4px;
     color: #3c4043;
-    font-family: arial,sans-serif;
     font-size: 14px;
     margin: 11px 4px;
     padding: 0 16px;
-    line-height: 34px;
     height: 36px;
     cursor: pointer;
+    transition: all 0.1s;
 }
 
 .buttons input:hover {
@@ -227,27 +240,21 @@ body
     color: #202124;
 }
 
-.language-section
-{
+.language-section {
     padding: 25px;
     text-align: center;
-    font-family: arial,sans-serif;
     font-size: 13px;
-    font-weight: 500;
     color: #3c4043;
 }
 
-.language-section a
-{
+.language-section a {
     text-decoration: none;
     color: #1a0dab;
-    font-weight: 500;
-    font-size: 14px;
     margin-left: 3px;
 }
 
 .language-section a:hover {
-    text-decoration: underline; 
+    text-decoration: underline;
 }
 
 
