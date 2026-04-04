@@ -1,0 +1,88 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&icon_names=apps" />
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+    <title>{% block title%}{% endblock%}</title>
+</head>
+
+<body>
+
+    <!-- ======== Navbar Start ======== -->
+
+    <nav class="nav">
+        <!-- ===== Navbar Links Section Start===== -->
+        <ul>
+            <!-- Links -->
+            <li>
+                <a href="https://mail.google.com/mail/u/0/#inbox">Gmail</a>
+            </li>
+            <li>
+                <a href="https://images.google.com/imghp?hl=en&gl=ar&gws_rd=ssl">Images</a>
+            </li>
+
+            <!-- Apps Icon -->
+            <li>
+                <a href="#">
+                    <span class="material-symbols-outlined">apps</span>
+                </a>
+            </li>
+
+            <!-- Sign In Button -->
+            <li>
+                <a href="https://myaccount.google.com/?utm_source=sign_in_no_continue&pli=1"
+                    class="sign-in-btn">
+                    Sign In
+                </a>
+            </li>
+        </ul>
+        <!-- ===== Navbar Links Section End===== -->
+
+    </nav>
+    <!-- ======== Navbar End ======== -->
+
+
+    <main>
+        {% block content %}
+
+        {% endblock %}
+    </main>
+
+    <!-- ======== Footer Start ======== -->
+    <footer class="footer">
+
+        <!-- ===== Footer Top Section ===== -->
+        <div class="footer-top">
+            Saudi Arabia
+        </div>
+
+        <!-- ===== Footer Bottom Section ===== -->
+        <div class="footer-bottom">
+
+            <!-- Left Links -->
+            <ul class="left">
+                <li>About</li>
+                <li>Advertising</li>
+                <li>Business</li>
+                <li>How Search works</li>
+            </ul>
+
+            <!-- Right Links -->
+            <ul class="right">
+                <li>Privacy</li>
+                <li><a href="{% url 'main:terms_view' %}">Terms</a></li>
+                <li>Settings</li>
+            </ul>
+        </div>
+
+    </footer>
+    <!-- ======== Footer End ======== -->
+
+</body>
+
+</html>
