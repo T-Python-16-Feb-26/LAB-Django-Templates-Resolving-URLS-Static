@@ -1,0 +1,60 @@
+{% extends 'main/base.html' %}
+{% load static %}
+
+{% block title %}Google Terms of Service{% endblock title %}
+
+{% block body_class %}terms-page{% endblock body_class %}
+
+{% block content %}
+<main class="terms-main">
+	<section class="terms-hero-section">
+		<img src="{% static 'images/tos_main_illustration.svg' %}" alt="Terms hero illustration" class="terms-hero-image">
+	</section>
+
+	<section class="terms-content" aria-label="Terms of service content">
+		<h1>Google Terms of Service</h1>
+
+		<p class="terms-meta">
+			Effective 5 January 2022 |
+			<a href="#">Archived versions</a> |
+			<a href="#">Download PDF</a>
+		</p>
+
+		<p class="terms-country">
+			<a href="#">Country version:</a>
+			Saudi Arabia
+		</p>
+
+		<h2>What's covered in these terms</h2>
+
+		<p class="terms-intro">
+			We know it's tempting to skip these Terms of Service, but it's important to establish what you can expect from us as you use Google
+			<a href="#">services</a>, and what we expect from you.
+		</p>
+
+		<p>
+			These Terms of Service reflect the
+			<a href="#">way that Google's business works</a>,
+			the laws that apply to our company, and
+			<a href="#">certain things that we've always believed to be true</a>.
+			As a result, these Terms of Service help define Google's relationship with you as you interact with our services.
+			For example, these terms include the following topic headings:
+		</p>
+
+		<ul>
+			<li>What you can expect from us, which describes how we provide and develop our services</li>
+			<li>What we expect from you, which establishes certain rules for using our services</li>
+			<li>Content in Google services, which describes the intellectual property rights to the content you find in our services</li>
+			<li>In case of problems or disagreements, which describes other legal rights you have, and what to expect in case someone violates these terms</li>
+		</ul>
+
+		<p>
+			Understanding these terms is important because by using our services, you're agreeing to these terms.
+		</p>
+
+		<p>
+			<a href="{% url 'main:home_view' %}">Return to Google Home</a>
+		</p>
+	</section>
+</main>
+{% endblock content %}
