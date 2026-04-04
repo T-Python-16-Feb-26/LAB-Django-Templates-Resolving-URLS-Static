@@ -6,15 +6,19 @@
 {% block title %}Google{% endblock %}
 
     {% block content %}
+    <form action="https://www.google.com/search?" method="get">
     <div class="main-section">
 
                 <img src="{% static 'images/google-logo.png' %}" class="logo-google">
+                
 
                 <div class="search-section">
                     <!--Search box-->
-                    <textarea ></textarea>
+                    <textarea name="q"></textarea>
                     <div class="search-box">
-                        <span class="material-symbols-outlined">search</span>
+                        <button class="icon-btn" type="submit">
+  <span class="material-symbols-outlined">search</span>
+</button>
                         <div class="img-search">
                             <a href="" title="Search by voice"><img src="{% static 'images/mircophone.png' %}" alt="mircophone-image"></a>
                             <a href="" title="Search by image"><img src="{% static 'images/camera.png' %}" alt="mircophone-image"></a>
@@ -23,7 +27,7 @@
                 </div>
                 <!--end of Search box-->
                 <div class="btn-box">
-                    <a class="btn-main-section" href="">Google Search</a>
+                    <button class="btn-main-section" type="submit">Google Search</button>
                     <a class="btn-main-section" href="https://doodles.google/">I'm Feeling Lucky</a>
                 </div>
 
@@ -34,6 +38,7 @@
                 </div>
 
             </div>
+        </form>
 
     {% endblock %}
 

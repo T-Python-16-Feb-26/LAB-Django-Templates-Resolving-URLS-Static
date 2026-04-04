@@ -18,8 +18,6 @@ main {
     display: flex;
     flex-direction: column;
     flex: 1;
-
-    
 }
 
 /*nav-bar design*/
@@ -148,23 +146,41 @@ main {
 }
 
 .search-section textarea{
-  width: 28.5rem;
-  height: 2.3rem;
-  border-radius: 20px;
-  border-color: rgb(230, 230, 230);
-  resize: none;
-  box-sizing: border-box;
-  padding: 0.6rem 1.9rem;
+    width: 28.5rem;
+    height: 2.3rem;
+    border-radius: 20px;
+    border-color: rgb(230, 230, 230);
+    resize: none;
+    box-sizing: border-box;
+    padding: 0.6rem 2.5rem;
+    font-family: Arial, sans-serif;
 }
 
 
-.search-box span{
-    color: #959ca3;
-    font-size: 15px;
+
+.icon-btn {
     position: absolute;
-    top: 0.7rem;
-    left: 0.7rem;
+    top: 1.2rem;
+    left: 0.3rem;
+    transform: translateY(-50%);
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    color: #959ca3;
+    display: flex;
+    align-items: center;
+    justify-content: center;
 }
+
+.icon-btn span{
+    font-size: 14px;
+}
+
+
+.icon-btn:hover {
+    color: black;
+}
+
 
 .img-search{
     position: absolute;
@@ -182,11 +198,13 @@ main {
 .btn-box{
     display: flex;
     flex-direction: row;
-    gap: 0.5rem;
+    gap: 0.6rem;
 }
 
 
+
 .btn-main-section{
+    cursor: pointer;
     color: black;
     background-color: rgb(230, 230, 230, 0.3);
     border-radius: 3px;
@@ -202,7 +220,7 @@ main {
 }
 
 .text-box{
-    font-size: 11px;
+    font-size: 10px;
 }
 
 .text-box a{
