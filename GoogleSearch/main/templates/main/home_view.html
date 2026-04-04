@@ -3,18 +3,24 @@
 {% block title %} {% endblock %}
 
 {% block content %}
-<div class="top-content">
-    <img src="{% static 'images/google-logo.png' %}" alt="">
-    <form method="get">
-        <div class="search-box">
-            <span class="left-icon"><span class="material-symbols-outlined">search</span></span>
-            <input type="text" placeholder="">
-            <div class="right-icons">
-                <span><img src="{% static 'images/mircophone.png' %}" alt="" class="search-icon"></span>
-                <span><img src="{% static 'images/camera.png' %}" alt="" class="search-icon"></span>
+<form method="get">
+        <div class="top-content">
+            <img src="{% static 'images/google-logo.png' %}" alt="">
+        
+                <div class="search-box">
+                    <span class="left-icon"><span class="material-symbols-outlined">search</span></span>
+                    <input type="text" placeholder="">
+                    <div class="right-icons">
+                        <span><img src="{% static 'images/mircophone.png' %}" alt="" class="search-icon"></span>
+                        <span><img src="{% static 'images/camera.png' %}" alt="" class="search-icon"></span>
+                    </div>
+                </div>
+            <div class="bottom-content">
+                <input type="submit" class="btn" value="Google Search">
+                <input type="submit" class="btn" name="" value="I'm feeling lucky" id="">
             </div>
+            <p>Google offered in: <a href="">العربية</a></p>
         </div>
-    </form>
 
-</div>
+</form>
 {% endblock %}

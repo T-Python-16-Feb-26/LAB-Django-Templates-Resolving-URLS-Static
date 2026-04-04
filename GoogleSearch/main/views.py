@@ -6,3 +6,7 @@ from django.http import HttpRequest, HttpResponse
 def home_view(request:HttpRequest):
     
     return render(request, 'main/home_view.html')
+
+def tos_view(request:HttpRequest):
+    
+    return render(request, 'main/tos_view.html')
