@@ -1,0 +1,50 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200">    <script src="{% static 'js/script.js' %}"></script>
+    <title>{% block title %} {% endblock %}</title>
+    
+</head>
+<body>
+    <!-- Header -->
+    <div class="wrapper">
+        <nav>
+            <a href="">Gmail</a>
+            <a href="">Images</a>
+            <span class="material-symbols-outlined">
+            apps
+            </span>
+            <button>Sign in</button>
+        </nav>
+    </div>
+    <!-- end Header -->
+    {% block content%}
+    <!-- content -->
+    {% endblock %}
+    <!-- Footer -->
+    <div class="footer">
+        <p>Saudi Arabia</p>
+        
+        <div class="bottom-footer">
+            <div class="left-bottom-footer">
+                <a href="">About</a>
+                <a href="">Advertising</a>
+                <a href="">Bussiness</a>
+                <a href="">How Search works</a> 
+            </div>
+            <div class="right-bottom-footer">
+                    <a href="">Privcy</a>
+                    <a href="{% url 'main:tos_view' %}">Terms</a>
+                    <a href="">Settings</a>
+            </div>
+        </div>
+    </div>
+    <!--end Footer-->
+</body>
+</html>

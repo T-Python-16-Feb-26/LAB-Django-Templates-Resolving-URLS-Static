@@ -1,0 +1,37 @@
+{% extends "main/base.html" %}
+{% load static %}
+{% block title %} {% endblock %}
+
+{% block content %}
+<form method="GET">
+    <div class="top-content">
+        <img src="{% static 'images/google-logo.png' %}" alt="Google logo">
+
+        <div class="search-box">
+            <span class="left-icon">
+                <span class="material-symbols-outlined">search</span>
+            </span>
+
+            <input type="text" name="q" id="searchInput">
+
+            <div class="right-icons">
+                <button type="button" id="micBtn" style="border:none; background:none; cursor:pointer;">
+                    <img src="{% static 'images/mircophone.png' %}" alt="Microphone" class="search-icon">
+                </button>
+
+                <span>
+                    <img src="{% static 'images/camera.png' %}" alt="Camera" class="search-icon">
+                </span>
+            </div>
+        </div>
+
+        <div class="bottom-content">
+            <input type="submit" class="btn" value="Google Search">
+            <input type="submit" class="btn" value="I'm feeling lucky">
+        </div>
+
+        <p>Google offered in: <a href="">العربية</a></p>
+    </div>
+</form>
+
+{% endblock %}
