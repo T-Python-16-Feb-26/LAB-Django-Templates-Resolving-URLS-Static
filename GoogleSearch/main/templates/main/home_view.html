@@ -3,13 +3,14 @@
 {% block title %} {% endblock %}
 
 {% block content %}
-<form method="get">
+<form method="GET">
+{% csrf_token %}
         <div class="top-content">
             <img src="{% static 'images/google-logo.png' %}" alt="">
         
                 <div class="search-box">
                     <span class="left-icon"><span class="material-symbols-outlined">search</span></span>
-                    <input type="text" placeholder="">
+                    <input type="text" name="q" placeholder="">
                     <div class="right-icons">
                         <span><img src="{% static 'images/mircophone.png' %}" alt="" class="search-icon"></span>
                         <span><img src="{% static 'images/camera.png' %}" alt="" class="search-icon"></span>
