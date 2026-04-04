@@ -1,0 +1,37 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" />
+    <link href="/static/css/style.css" rel="stylesheet" />
+    <title>{% block title %}Google{% endblock %}</title>
+</head>
+<body>
+
+    <div class="nav-link">
+        <nav>
+            <a href="https://mail.google.com/">Gmail</a>
+            <a href="https://www.google.com/imghp">Images</a>
+            <span class="material-symbols-outlined">apps</span>
+            <button type="submit">Sign in</button>
+        </nav> <!-- End Nav -->
+
+        <main>
+            {% block content %}
+
+            {% endblock %}
+        </main>
+
+        
+
+
+
+        
+
+
+    </div> <!-- End nav-link -->
+    
+</body>
+</html>
