@@ -1,0 +1,34 @@
+{% extends 'core/base.html' %}
+{% load static %}
+
+{% block title %}Google{% endblock %}
+
+{% block content %}
+<div class="page-wrapper">
+
+
+    <main class="main-content">
+        <div class="logo">
+            <img src="{% static 'images/google-logo.png' %}" alt="Google Logo">
+        </div>
+
+
+        <form action="{% url 'search' %}" method="get" class="search-form">
+    <div class="search-box">
+        <span class="material-symbols-outlined search-icon">search</span>
+
+        <input type="text" name="q" class="search-input" placeholder="Search Google or type a URL">
+
+        <img src="{% static 'images/mircophone.png' %}" alt="Microphone" class="search-image-icon">
+        <img src="{% static 'images/camera.png' %}" alt="Camera" class="search-image-icon">
+    </div>
+
+    <div class="search-buttons">
+        <button type="submit" class="search-btn">Google Search</button>
+        <button type="submit" name="lucky" value="1" class="search-btn">I'm Feeling Lucky</button>
+    </div>
+    <p class="language-text">  Google offered in: <a href="#">العربية</a></p>
+</form>
+    </main>
+</div>
+{% endblock %}

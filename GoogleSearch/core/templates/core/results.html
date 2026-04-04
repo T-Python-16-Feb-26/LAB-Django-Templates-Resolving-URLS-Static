@@ -1,0 +1,48 @@
+{% extends 'core/base.html' %}
+{% load static %}
+
+{% block title %}Search Results{% endblock %}
+
+{% block content %}
+<div class="results-page">
+    <header class="results-header">
+        <a href="{% url 'home' %}" class="results-logo">
+            <img src="{% static 'images/google-logo.png' %}" alt="Google Logo">
+        </a>
+
+        <form action="{% url 'search' %}" method="get" class="results-search-form">
+            <div class="results-search-box">
+                <span class="material-symbols-outlined search-icon">search</span>
+
+                <input
+                    type="text"
+                    name="q"
+                    value="{{ query }}"
+                    class="results-search-input"
+                >
+
+                <img src="{% static 'images/microphone.png' %}" alt="Microphone" class="search-image-icon">
+                <img src="{% static 'images/camera.png' %}" alt="Camera" class="search-image-icon">
+            </div>
+        </form>
+    </header>
+
+    <main class="results-body">
+        {% if query %}
+            <p class="results-count">Results for: <strong>{{ query }}</strong></p>
+        {% endif %}
+
+        {% for result in results %}
+            <div class="result-item">
+                <div class="result-url">{{ result.url }}</div>
+                <a href="{{ result.url }}" target="_blank" class="result-title">
+                    {{ result.title }}
+                </a>
+                <p class="result-description">{{ result.description }}</p>
+            </div>
+        {% empty %}
+            <p class="results-count">No results found.</p>
+        {% endfor %}
+    </main>
+</div>
+{% endblock %}
