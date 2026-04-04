@@ -3,9 +3,12 @@
 *{
     padding: 0px;
     margin: 0px;
-    font-family: Arial, sans-serif;
-    background-color: white;
     box-sizing: border-box;
+}
+
+body{
+    font-family: 'Roboto',Arial, sans-serif;
+    background-color: white;
 }
 
 .wrapper{
@@ -25,7 +28,7 @@ background: #1a73e8;
   border: 1px solid #1a73e8;
   border-radius: 3px;
   padding: 4px 25px;
-  font-family: Arial, sans-serif;
+  font-family: 'Roboto', Arial, sans-serif;
   font-size: 15px;
   line-height: 27px;
   text-align: center;
@@ -159,7 +162,7 @@ nav a{
     background-color: #f8f9fa;
     color: #3c4043;
     font-size: 18px;
-    font-family: Arial, sans-serif;
+    font-family: 'Roboto',Arial, sans-serif;
     padding: 18px 36px;
     border: 1px solid transparent;
     border-radius: 5px;
