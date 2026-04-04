@@ -1,0 +1,64 @@
+{% extends 'main/base.html' %}
+{% load static %}
+
+{% block title %}Google{% endblock title %}
+
+{% block body_class %}home-page{% endblock body_class %}
+
+{% block content %}
+<main class="home-main">
+	<section class="search-section" aria-label="Google search">
+		<div class="google-logo-link" aria-label="Google logo">
+			<img src="{% static 'images/google-logo.png' %}" class="google-logo google-logo-default" alt="Google">
+			<img src="{% static 'images/google-logo-green.png' %}" class="google-logo google-logo-green" alt="Google green logo" aria-hidden="true">
+		</div>
+
+		<form class="home-search-wrapper" action="https://www.google.com/search" method="get" role="search">
+			<div class="search-form">
+				<span class="material-symbols-outlined search-left-icon" aria-hidden="true">search</span>
+				<input
+					type="text"
+					name="q"
+					class="search-input"
+					aria-label="Search"
+					autocomplete="off"
+					required
+				>
+				<div class="search-right-icons">
+					<img src="{% static 'images/mircophone.png' %}" alt="Search by voice" class="search-action-icon">
+					<img src="{% static 'images/camera.png' %}" alt="Search by image" class="search-action-icon">
+				</div>
+			</div>
+
+			<div class="search-buttons">
+				<button type="submit" class="search-btn">Google Search</button>
+				<button type="button" class="search-btn">I'm Feeling Lucky</button>
+			</div>
+		</form>
+
+		<p class="offered-language">
+			Google offered in:
+			<a href="#">العربية</a>
+		</p>
+	</section>
+</main>
+{% endblock content %}
+
+{% block page_footer %}
+<footer class="home-footer">
+	<div class="footer-location">Saudi Arabia</div>
+	<div class="footer-links-row">
+		<div class="footer-links-group">
+			<a href="#">About</a>
+			<a href="#">Advertising</a>
+			<a href="#">Business</a>
+			<a href="#">How Search works</a>
+		</div>
+		<div class="footer-links-group">
+			<a href="#">Privacy</a>
+			<a href="{% url 'main:terms_view' %}">Terms</a>
+			<a href="#">Settings</a>
+		</div>
+	</div>
+</footer>
+{% endblock page_footer %}
