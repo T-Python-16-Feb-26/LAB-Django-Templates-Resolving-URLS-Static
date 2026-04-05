@@ -18,9 +18,10 @@ def mode_view(request:HttpRequest,mode):
     response = redirect(request.GET.get("next", "/"))
 
     if mode == "light":
-        response.set_cookie("mode", "light")
+        response.set_cookie("mode", "light", max_age=60*60*24*7)
+
     elif mode == "dark":
-        response.set_cookie("mode", "dark")
+        response.set_cookie("mode", "dark", max_age=60*60*24*7)
 
 
     return response

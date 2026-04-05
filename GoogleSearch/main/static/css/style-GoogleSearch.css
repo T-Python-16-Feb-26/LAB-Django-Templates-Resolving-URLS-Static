@@ -145,15 +145,16 @@ main {
     position: relative;
 }
 
-.search-section textarea{
+.search-section input{
     width: 28.5rem;
     height: 2.3rem;
     border-radius: 20px;
-    border-color: rgb(230, 230, 230);
-    resize: none;
+    border: 1px solid rgb(230, 230, 230);
+    box-shadow: none;
     box-sizing: border-box;
     padding: 0.6rem 2.5rem;
     font-family: Arial, sans-serif;
+  
 }
 
 
@@ -345,13 +346,17 @@ body.dark .toggle a.active {
 /*dark mode main-section*/
 body.dark .main-section {color: white;}
 
-body.dark .search-section textarea {
+body.dark .logo-google{
+    width: 40vh;
+}
+
+body.dark .search-section input {
     background-color: #4e5350;
     color: white;
     border: none;
 }
 
-body.dark .search-section textarea:focus{
+body.dark .search-section input:focus{
     background-color: #303134;
     outline: none;
 }
@@ -359,6 +364,19 @@ body.dark .search-section textarea:focus{
 body.dark .icon-btn {color: #9aa0a6;}
 
 body.dark .icon-btn:hover {color: white;}
+
+body.dark .dark-icon{ 
+    font-size: 19px;
+    margin-top: 0.3rem;
+    text-decoration: none;
+}
+
+.img-search a {
+    text-decoration: none; 
+
+}
+
+
 
 body.dark .btn-main-section{
     background-color: #2e3231;

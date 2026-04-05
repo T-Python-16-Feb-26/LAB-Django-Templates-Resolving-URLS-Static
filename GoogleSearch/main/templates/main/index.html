@@ -7,38 +7,51 @@
 
     {% block content %}
     <form action="https://www.google.com/search?" method="get">
-    <div class="main-section">
-
+        <div class="main-section">
+            {% if request.COOKIES.mode == 'dark' %}
+                <img src="{% static 'images/logo-dark.png' %}" class="logo-google">
+            {% else %}
                 <img src="{% static 'images/google-logo.png' %}" class="logo-google">
-                
-
-                <div class="search-section">
-                    <!--Search box-->
-                    <textarea name="q"></textarea>
-                    <div class="search-box">
-                        <button class="icon-btn" type="submit">
-                            <span class="material-symbols-outlined">search</span>
-                        </button>
-                        <div class="img-search">
-                            <a href="" title="Search by voice"><img src="{% static 'images/mircophone.png' %}" alt="mircophone-image"></a>
-                            <a href="" title="Search by image"><img src="{% static 'images/camera.png' %}" alt="mircophone-image"></a>
-                        </div>
+            {% endif %}
+            <div class="search-section">
+                <!--Search box-->
+                <input type="text" name="q">
+                <div class="search-box">
+                    <button class="icon-btn" type="submit">
+                        <span class="material-symbols-outlined">search</span>
+                    </button>
+                    <div class="img-search">
+                        {% if request.COOKIES.mode == 'dark' %}
+                            <a href="" title="Search by voice" class="material-symbols-outlined dark-icon">mic</a>
+                        {% else %}
+                            <a href="" title="Search by voice">
+                               <img src="{% static 'images/mircophone.png' %}" alt="microphone-image">
+                            </a>
+                        {% endif %}
+                        {% if request.COOKIES.mode == 'dark' %}
+                            <a href="" title="Search by image" class="material-symbols-outlined dark-icon">photo_camera</a>
+                        {% else %}
+                            <a href="" title="Search by image">
+                                <img src="{% static 'images/camera.png' %}" alt="camera-image">
+                            </a>
+                        {% endif %}
                     </div>
                 </div>
-                <!--end of Search box-->
-                <div class="btn-box">
-                    <button class="btn-main-section" type="submit">Google Search</button>
-                    <a class="btn-main-section" href="https://doodles.google/">I'm Feeling Lucky</a>
-                </div>
+            </div>
+            <!--end of Search box-->
+            <div class="btn-box">
+                <button class="btn-main-section" type="submit">Google Search</button>
+                <a class="btn-main-section" href="https://doodles.google/">I'm Feeling Lucky</a>
+            </div>
 
-                <div class="text-box">
-                    Google offered in:
-                    <a href="" title="jddd"> العربية</a>
-
-                </div>
+            <div class="text-box">
+                Google offered in:
+                <a href="" title="jddd"> العربية</a>
 
             </div>
-        </form>
+        </div>
+
+    </form>
 
     {% endblock %}
 
