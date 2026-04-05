@@ -1,0 +1,33 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Google Search</title>
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins&display=swap" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="{% static 'main/css/style.css' %}">
+</head>
+<body>
+
+<!--  NAVBAR -->
+<div class="nav">
+    <div class="nav-right">
+        <a href="#">Gmail</a>
+        <a href="#">Images</a>
+
+        <img src="{% static 'main/icons/grid_dot.png' %}" class="nav-icon">
+
+        <button class="signin">Sign in</button>
+    </div>
+</div>
+
+<!--for page contant-->
+{% block content %}
+{% endblock %}
+
+</body>
+</html>
