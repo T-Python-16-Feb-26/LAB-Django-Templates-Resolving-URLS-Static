@@ -1,0 +1,67 @@
+{% extends 'main/base.html' %}
+{% load static %}
+
+{% block content %}
+
+<div class="terms-page">
+
+    <!-- IMAGE OF TERMS PAGE-->
+    <div class="terms-image">
+        <img src="{% static 'main/images/tos_main_illustration.svg' %}" alt="terms">
+    </div>
+
+    <!-- TERMS CONTENT -->
+    <div class="terms-content">
+
+        <h1>Google Terms of Service</h1>
+
+        <p class="small">
+            Effective 5 January 2022 |
+            <a href="#">Archived versions</a> |
+            <a href="#">Download PDF</a>
+        </p>
+
+        <p class="small">
+            <span style="color:#1a0dab;">Country version:</span> Saudi Arabia
+        </p>
+
+        <h2>What’s covered in these terms</h2>
+
+
+    
+         <p class="highlight">
+         We know it’s tempting to skip these Terms of Service, but it’s important to establish what you can expect from us as you use Google
+         <a href="#">services</a>, and what we expect from you.
+       </p>
+
+        <p class="service-reflect">
+        These Terms of Service reflect
+        <a href="#">the way that Google’s business works</a>, the laws that apply to our company, and
+        <a href="#">certain things that we’ve always believed to be true</a>.
+        As a result, these Terms of Service help define Google’s relationship with you as you interact with our services.
+        For example, these terms include the following topic headings:
+       </p>
+
+       <ul class="terms-list">
+       <li><a href="#">What you can expect from us</a>, which describes how we provide and develop our services</li>
+       <li><a href="#">What we expect from you</a>, which establishes certain rules for using our services</li>
+       <li><a href="#">Content in Google services</a>, which describes intellectual property rights</li>
+       <li><a href="#">In case of problems or disagreements</a>, which explains legal rights</li>
+       </ul>
+
+       <div class="terms-footer">
+
+       <a href="{% url 'home' %}">Google</a> 
+       <span>·</span>
+       <a href="#">About Google</a>
+       <span>·</span>
+       <a href="#">Privacy</a>
+       <span>·</span>
+       <a href="{% url 'terms' %}">Terms</a>
+       <span>·</span>
+       <a href="#">Transparency Center</a>
+    </div>
+    </div>
+</div>
+
+{% endblock %}
