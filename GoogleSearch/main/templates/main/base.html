@@ -9,7 +9,7 @@
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" />
     <title>{% block title %}{% endblock %}</title>
 </head>
-<body>
+<body {% if "mode" in request.COOKIES and request.COOKIES.mode == "dark" %} class="dark" {% endif %}>
     <div class="all-content">
         <!--nav bar section-->
         <nav class="nav-bar">
@@ -19,6 +19,10 @@
             </div>
             
             <a href="https://about.google/products/" title="Google apps"><span class="material-symbols-outlined">apps</span></a>
+            <div class="toggle">
+                <a href="{% url 'main:mode_view' 'light' %}?next={{request.path}}" class="{% if request.COOKIES.mode != 'dark' %}active{% endif %}">Light</a>
+                <a href="{% url 'main:mode_view' 'dark' %}?next={{request.path}}" class="{% if request.COOKIES.mode == 'dark' %}active{% endif %}">Dark</a>
+            </div>
             <a class="btn" href="">Sign in</a>
         </nav>
         <!--end of nav bar-->
