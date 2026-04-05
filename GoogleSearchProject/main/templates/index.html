@@ -1,0 +1,21 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block content %}
+<div style="display: flex; flex-direction: column; align-items: center; justify-content: center; height: 80vh;">
+    <img src="{% static 'main/images/google-logo.png' %}" alt="Google Logo" style="width: 272px;">
+    
+    <div style="position: relative;">
+        <span class="material-icons" style="position: absolute; left: 15px; top: 12px; color: #9aa0a6;">search</span>
+        <input type="text" style="width: 580px; padding: 12px 45px; border: 1px solid #dfe1e5; border-radius: 24px; font-size: 16px; outline: none;">
+    </div>
+
+    <div style="margin-top: 30px;">
+        <button style="padding: 10px 20px; background: #f8f9fa; border: none; border-radius: 4px; margin: 5px; cursor: pointer;">Google Search</button>
+    </div>
+
+    <div style="margin-top: 20px;">
+        <a href="{% url 'main:terms_view' %}" style="text-decoration: none; color: #70757a; font-size: 14px;">Terms</a>
+    </div>
+</div>
+{% endblock %}
