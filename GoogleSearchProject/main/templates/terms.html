@@ -1,0 +1,27 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block title %}Terms of Service – Google{% endblock %}
+
+{% block content %}
+<div style="max-width: 800px; margin: 40px auto; padding: 20px; font-family: 'Roboto', sans-serif;">
+    
+    <div style="text-align: center; margin-bottom: 40px;">
+        <img src="{% static 'images/main_illustration.svg' %}" alt="Terms Illustration" style="width: 100%; max-width: 450px;">
+    </div>
+
+    <h1 style="font-weight: 400; color: #202124; margin-bottom: 10px;">Google Terms of Service</h1>
+    <p style="color: #70757a; margin-bottom: 30px;">Effective March 31, 2026</p>
+    
+    <div style="line-height: 1.6; color: #3c4043;">
+        <h3 style="font-weight: 500;">What's covered in these terms</h3>
+        <p>We know it’s tempting to skip these Terms of Service, but it’s important to establish what you can expect from us as you use Google services...</p>
+    </div>
+    
+    <div style="margin-top: 30px; border-top: 1px solid #eee; padding-top: 20px;">
+        <a href="{% url 'home_view' %}" style="color: #1a73e8; text-decoration: none; font-weight: 500;">
+             Back to Search
+        </a>
+    </div>
+</div>
+{% endblock %}

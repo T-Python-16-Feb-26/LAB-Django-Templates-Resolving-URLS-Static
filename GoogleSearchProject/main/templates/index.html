@@ -1,0 +1,27 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block content %}
+<div style="display: flex; flex-direction: column; align-items: center; justify-content: center; height: 80vh;">
+    <img src="{% static 'images/google2-logo.png' %}" alt="Google Logo" style="width: 272px; margin-bottom: 20px;">
+    
+    <div style="position: relative; display: flex; align-items: center;">
+        <span class="material-icons" style="position: absolute; left: 15px; color: #9aa0a6;">search</span>
+        
+        <input type="text" style="width: 580px; padding: 12px 100px 12px 45px; border: 1px solid #dfe1e5; border-radius: 24px; font-size: 16px; outline: none; box-shadow: none;">
+
+        <div style="position: absolute; right: 15px; display: flex; align-items: center; gap: 12px;">
+            <img src="{% static 'images/mircophone.png' %}" alt="Mic" style="width: 20px; cursor: pointer;">
+            <img src="{% static 'images/camera.png' %}" alt="Camera" style="width: 20px; cursor: pointer;">
+        </div>
+    </div>
+
+    <div style="margin-top: 30px;">
+        <button style="padding: 10px 20px; background: #f8f9fa; border: 1px solid #f8f9fa; border-radius: 4px; margin: 5px; cursor: pointer; color: #3c4043;">Google Search</button>
+    </div>
+
+    <div style="margin-top: 20px;">
+        <a href="{% url 'terms_view' %}" style="text-decoration: none; color: #70757a; font-size: 14px;">Terms</a>
+    </div>
+</div>
+{% endblock %}
