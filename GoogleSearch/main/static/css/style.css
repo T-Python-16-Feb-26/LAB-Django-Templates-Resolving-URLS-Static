@@ -9,7 +9,8 @@ body{
     font-weight: 400;
     font-family: 'Roboto', Arial, sans-serif;
 }
- /* nav */
+
+/* nav */
 nav{
     display: flex;
     flex-direction: row;
@@ -18,6 +19,10 @@ nav{
     font-size: 15px;
     padding: 1rem ;
     gap: 1.5rem;
+}
+nav :hover {
+    color: black;
+    border-radius: 0.5rem;
 }
 a{
     color: rgb(105, 103, 103);
@@ -44,9 +49,12 @@ nav button {
     color: white;
     padding: 10px 27px;
     border-radius: 0.5rem;
-    box-shadow: 0px 0px 5px 0px rgba(0, 0, 0, 0.2);
+    /* box-shadow: 0px 0px 5px 0px rgba(0, 0, 0, 0.2); */
     border: none;
     font-family: 'Roboto', Arial, sans-serif;
+}
+nav button:hover {
+    background-color: rgb(16, 16, 175);
 }
 nav button a{
     color: rgb(255, 255, 255);
@@ -60,7 +68,7 @@ nav button a{
     justify-content: center;
     align-items: center;
     gap: 2rem;
-    margin-top: 10rem;
+    margin-top: 8rem;
 }
 .search-section img{
     width: 350px;
@@ -73,7 +81,7 @@ nav button a{
     border-radius: 0.5rem;
     border: none;
     font-size: 15px;
-    /* margin-bottom: 2rem; */
+    /* margin-bottom: 1rem; */
 }
 .search-form {
     display: flex;
@@ -106,8 +114,8 @@ nav button a{
     width: 600px;
     padding: 14px 95px 14px 45px;
     border-radius: 2rem;
-    border: 1px solid rgb(105, 103, 103);
-    font-size: 18px;
+    border: 1px solid rgb(226, 220, 220);
+    font-size: 15px;
     margin-bottom: 1rem;
 }
 .search-box .material-symbols-outlined{
@@ -116,7 +124,6 @@ nav button a{
     top: 40%;
     transform: translateY(-50%);
     color: rgb(105, 103, 103);
-    
 }
 
 .icon-right{
@@ -138,6 +145,9 @@ nav button a{
     gap: 1rem;
     margin-bottom: 0.5rem;
 }
+.search-buttons button{
+    background-color: rgb(235, 235, 235);
+}
 .search-buttons button a{
     text-decoration: none;
     font-family: 'Roboto', Arial, sans-serif;
@@ -145,6 +155,7 @@ nav button a{
 .search-buttons button:hover {
     box-shadow: 0 1px 3px rgba(0, 0, 0, 0.2);
 }
+
 /* footer */
 footer{
     position: fixed;
@@ -153,14 +164,17 @@ footer{
     background-color: #f2f2f2;
     font-size: 15px;
 }
+
 .footer-top{
     padding: 15px 30px;
     border-bottom: 1px solid #dadce0;
 }
+
 .footer-top p {
     margin: 0;
     color: #202124;
 }
+
 .footer-bottom{
     display: flex;
     justify-content: space-between;
@@ -175,6 +189,7 @@ footer{
     text-decoration: none;
     color: #202124;
 }
+
 /* style terms_page */
 .terms-content{
     display: flex;
@@ -199,7 +214,77 @@ footer{
 .terms-text b{
     color: black;
 }
+
 .terms-text a{
+    color: blue;
+    text-decoration: none;
+}
+/* dark-mode */
+
+body.dark-mode {
+    background-color: rgb(60, 58, 58);
+    color: rgb(255, 255, 255);
+}
+.dark-mode a {
+    color: rgb(255, 255, 255);
+}
+.dark-mode nav :hover {
+    color: black;
+}
+.dark-mode .search-section button {
+    color: rgb(255, 255, 255);
+}
+.dark-mode .search-buttons button {
+    background-color:rgb(43, 42, 42);
+}
+
+.dark-mode .search-buttons button a {
+    text-decoration: none;
+    font-family: 'Roboto', Arial, sans-serif;
+    color: white;
+}
+
+.dark-mode .search-buttons button:hover {
+    box-shadow: 0 1px 3px rgba(248, 248, 248, 0.2);
+}
+
+.dark-mode .language p {
+    color: rgb(255, 255, 255);
+}
+
+.dark-mode .language p a {
+    color: rgb(255, 255, 255);
+}
+
+.dark-mode .search-box input {
+    color: white;
+    background-color: rgb(43, 42, 42);
+    border: 1px solid rgb(226, 220, 220);
+}
+
+.dark-mode footer {
+    background-color: rgb(32, 30, 30);
+}
+
+.dark-mode .footer-top {
+    border-bottom: 1px solid rgb(105, 103, 103);
+}
+
+.dark-mode .footer-top p {
+    color: rgb(255, 255, 255);
+}
+
+.dark-mode .footer-bottom a {
+    color: rgb(255, 255, 255);
+}
+
+.dark-mode .terms-text h1,
+.dark-mode .terms-text h2,
+.dark-mode .terms-text p,
+.dark-mode .terms-text b {
+    color: rgb(255, 255, 255);
+}
+.dark-mode .terms-text a {
     color: blue;
     text-decoration: none;
 }
