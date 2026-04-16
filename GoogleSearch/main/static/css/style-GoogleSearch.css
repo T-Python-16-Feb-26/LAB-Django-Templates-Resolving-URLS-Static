@@ -1,0 +1,409 @@
+
+html, body {
+    height: 100%;
+    margin: 0;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    font-family: 'Arial', sans-serif;
+}
+
+main {
+    flex: 1;
+}
+
+.all-content{
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+}
+
+/*nav-bar design*/
+
+.nav-bar{
+    display: flex;
+    flex-direction: row;
+    justify-content: end;
+    gap: 15px;
+    align-items: center; 
+    padding: 0.8rem 1rem ;
+}
+
+.link-nav-bar{
+    display: flex;
+    flex-direction: row;
+    gap: 0.7rem;
+    margin-right: 0.4rem;
+}
+
+.link-nav-bar a{
+    color: black;
+    text-decoration: none;
+    font-size: 10px;
+}
+
+.link-nav-bar a:hover{
+    text-decoration: underline 1px;
+    color: black;
+}
+
+.nav-bar span{
+    color: rgb(100, 100, 100);
+    font-size: 19.2px;
+    margin-top: 0.3rem;
+}
+
+.nav-bar span:hover{
+    background-color: rgb(230, 230, 230);
+    border-radius: 20px;
+}
+
+.btn{
+    text-decoration: none;
+    background-color: #1a73e8;
+    border: none;
+    color: white;
+    border-radius: 5px;
+    padding: 0.5rem 1.3rem;
+    font-size: 11px;
+}
+
+.btn:hover{
+    text-decoration: underline 1px;
+   
+}
+/*end of nav-bar design*/
+
+
+/*footer section*/
+
+.main-footer{
+    background-color: #f2f2f2;
+    width: 100%;
+    padding: 0.4rem 0; 
+    align-items: center;
+
+}
+
+.main-footer h6{
+    padding:  0.2rem 1.4rem;
+    margin: 0;
+    font-size: 12px;
+    font-weight: 100;
+}
+
+.main-footer hr{
+    height: 1px;
+  background-color: rgb(220, 220, 220);
+  border: none;
+}
+
+.line-footer{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    padding:0 1.7rem;
+    margin-top: 0.6rem;
+}
+
+.links-line{
+    display: flex;
+    flex-direction: row;
+    gap: 1.3rem;
+}
+
+.links a{
+    text-decoration: none;
+    font-size: 12px;
+    color: black;
+}
+
+.links a:hover{
+    text-decoration: underline 1px;
+    color: black;
+}
+
+
+
+/*main section design*/
+
+.main-section{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 9rem;
+    gap: 1.3rem;
+
+}
+.logo-google{
+    width: 32vh;
+}
+
+.search-section{
+    position: relative;
+}
+
+.search-section input{
+    width: 28.5rem;
+    height: 2.3rem;
+    border-radius: 20px;
+    border: 1px solid rgb(230, 230, 230);
+    box-shadow: none;
+    box-sizing: border-box;
+    padding: 0.6rem 2.5rem;
+    font-family: Arial, sans-serif;
+  
+}
+
+
+
+.icon-btn {
+    position: absolute;
+    top: 1.2rem;
+    left: 0.3rem;
+    transform: translateY(-50%);
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    color: #959ca3;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.icon-btn span{
+    font-size: 14px;
+}
+
+
+.icon-btn:hover {
+    color: black;
+}
+
+
+.img-search{
+    position: absolute;
+    top: 0.4rem;
+    right: 0.6rem;
+    display: flex;
+    flex-direction: row;
+    gap: 0.5rem;
+}
+.img-search img{
+    width: 23px;
+}
+
+
+.btn-box{
+    display: flex;
+    flex-direction: row;
+    gap: 0.6rem;
+}
+
+
+
+.btn-main-section{
+    cursor: pointer;
+    color: black;
+    background-color: rgb(230, 230, 230, 0.3);
+    border-radius: 3px;
+    border: none;
+    padding: 0.5rem 0.9rem;
+    font-size: 11px;
+    font-weight: 150;
+    text-decoration: none;
+}
+
+.btn-main-section:hover{
+    box-shadow: 0 1px 6px rgba(88, 88, 88, 0.3);
+}
+
+.text-box{
+    font-size: 10px;
+}
+
+.text-box a{
+    color: #2f25b3;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.text-box a:hover{
+    text-decoration: underline 1px;
+    font-weight: bold;
+    color: #2f25b3;
+}
+
+/*end of main section design*/
+
+
+/*main terms section design*/
+
+.main-terms{
+   display: flex;
+   flex-direction: column;
+   padding: 0 16rem;
+   margin-bottom: 4rem;
+}
+
+.img-terms{
+    width: 110vh;
+}
+
+.text-content{
+    display: flex;
+    flex-direction: column;
+}
+
+.text-content p{
+    font-size: 14px;
+    margin: 0.2rem 0;
+}
+
+.link-term {
+    color: #1f12ad;
+    text-decoration: none;
+}
+
+.text-content h3{
+    margin: 0.5rem 0;
+}
+
+.text-content h4{
+    margin: 0.6rem 0;
+}
+
+.text-content h5{
+    margin: 0.5rem 0;
+}
+
+.text-content ul{
+    padding-left: 0.5rem;
+    margin-left: 0.5rem;
+}
+
+
+
+/*Dark mode*/
+.toggle {
+    display: flex;
+    background: rgb(190, 190, 190);
+    border-radius: 20px;
+    padding: 2px;
+}
+
+.toggle a {
+    padding: 5px 12px;
+    text-decoration: none;
+    color: black;
+    border-radius: 20px;
+    font-size: 10px;
+}
+
+.toggle a.active {
+
+    background: black;
+    color: white;
+}
+
+body.dark {
+    background-color: #1f1f1f;
+    color: white;
+}
+
+body.dark .all-content {background-color: #1f1f1f;}
+
+
+/*drak mode nav-bar*/
+body.dark a {color: white;}
+
+
+body.dark .nav-bar {background-color: #1f1f1f;}
+
+body.dark .link-nav-bar a {color: white;}
+
+body.dark .nav-bar span {color: #c4c7c5;}
+
+body.dark .nav-bar span:hover {background-color: #2a2a2a;}
+
+body.dark .btn {
+    background-color: #8ab4f8;
+    color: #202124;
+}
+
+
+body.dark .toggle {background: #303134;}
+
+body.dark .toggle a {color: white;}
+
+body.dark .toggle a.active {
+    background: white;
+    color: black;
+}
+
+/*dark mode main-section*/
+body.dark .main-section {color: white;}
+
+body.dark .logo-google{
+    width: 40vh;
+}
+
+body.dark .search-section input {
+    background-color: #4e5350;
+    color: white;
+    border: none;
+}
+
+body.dark .search-section input:focus{
+    background-color: #303134;
+    outline: none;
+}
+
+body.dark .icon-btn {color: #9aa0a6;}
+
+body.dark .icon-btn:hover {color: white;}
+
+body.dark .dark-icon{ 
+    font-size: 19px;
+    margin-top: 0.3rem;
+    text-decoration: none;
+}
+
+.img-search a {
+    text-decoration: none; 
+
+}
+
+
+
+body.dark .btn-main-section{
+    background-color: #2e3231;
+    color: white;
+}
+
+body.dark .btn-main-section:hover{box-shadow: 0 1px 6px rgba(255, 255, 255, 0.2);}
+
+body.dark .text-box{color: #bdc1c6;}
+
+body.dark .text-box a {color: #8ab4f8;}
+
+/*dark mode footer */
+body.dark .main-footer {background-color: #171717;}
+
+body.dark .main-footer h6 {color: #9aa0a6;}
+
+body.dark .main-footer hr {background-color: #2d2f2e;}
+
+body.dark .main-footer h6{color: white;}
+
+body.dark .links a{color: white;}
+
+body.dark .links a:hover{color: white;}
+
+body.dark .main-terms{color: white;}
+
+body.dark .link-term{color: #8ab4f8;}
+
+

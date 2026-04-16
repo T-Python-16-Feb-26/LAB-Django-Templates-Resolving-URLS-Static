@@ -1,0 +1,61 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon"  href="{% static 'images/Google.png' %}"> 
+    <link rel="stylesheet" href=" {% static 'css/style-GoogleSearch.css'%}">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" />
+    <title>{% block title %}{% endblock %}</title>
+</head>
+<body {% if "mode" in request.COOKIES and request.COOKIES.mode == "dark" %} class="dark" {% endif %}>
+    <div class="all-content">
+        <!--nav bar section-->
+        <nav class="nav-bar">
+            <div class="link-nav-bar">
+                <a href="https://mail.google.com/mail/u/0/?ogbl#inbox">Gmail</a>
+                <a href="https://www.google.com/imghp?hl=en&authuser=0&ogbl">Images</a>
+            </div>
+            
+            <a href="https://about.google/products/" title="Google apps"><span class="material-symbols-outlined">apps</span></a>
+            <div class="toggle">
+                <a href="{% url 'main:mode_view' 'light' %}?next={{request.path}}" class="{% if request.COOKIES.mode != 'dark' %}active{% endif %}">Light</a>
+                <a href="{% url 'main:mode_view' 'dark' %}?next={{request.path}}" class="{% if request.COOKIES.mode == 'dark' %}active{% endif %}">Dark</a>
+            </div>
+            <a class="btn" href="">Sign in</a>
+        </nav>
+        <!--end of nav bar-->
+        
+        <main>
+            {% block content %}
+
+            {% endblock %}
+                  
+        </main>
+        <footer>
+            <div class="main-footer">
+                <h6> Saudi Arabia</h6>
+                <hr>
+                <div class="line-footer">
+                    <div class="links-line links">
+                        <a href="https://about.google/?utm_source=google-SA&utm_medium=referral&utm_campaign=hp-footer&fg=1">About</a>
+                        <a href="https://business.google.com/en-all/google-ads/?subid=ww-ww-et-g-awa-a-g_hpafoot1_1!o2&utm_source=google.com&utm_medium=referral&utm_campaign=google_hpafooter&fg=1">Advertising</a>
+                        <a href="https://business.google.com/ar-all/business-profile/?subid=ww-ww-et-g-awa-a-g_hpbfoot1_1!o2&utm_source=google.com&utm_medium=referral&utm_campaign=google_hpbfooter&fg=1">Business</a>
+                        <a href="https://www.google.com/search/howsearchworks/?fg=1">How Search works</a>
+                    </div>
+                    <div class="links-line links">
+                        <a href="https://policies.google.com/privacy?hl=en-SA&fg=1">Privacy</a>
+                        <a href="{% url 'main:terms_view' %}">Terms</a>
+                        <a href="https://www.google.com/preferences?hl=en-SA&fg=1">Settings</a>
+                    </div>
+
+                </div>
+            </div>
+
+        </footer>
+    </div>
+
+
+</body>
+</html>
